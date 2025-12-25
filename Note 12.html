@@ -1,0 +1,160 @@
+<!-- now we are going yo learn about flexbox-->
+<!-- flexbox is another way to create layout-->
+<!-- flexbox is used to create the header in the page -->
+<!-- flexbox is dimilar to CSS GRID -->
+<!-- it can create the same color layout but it more flexible-->
+<!-- so let go into our code and crrate a new file and practice flexbox-->
+<!-- now we will compare flexbox to grid to see there differences-->
+<!-- now to create a flexbox we now create a <div></div> and inside this <div></div> we create two more <div></div> inside-->
+<!-- so we are going to use inline-block so it will be easy to keep our css and html code together and easy to review in future-->
+<!-- just like grid flexbox also needs a container 
+and the elements inside that container will be our flexbox-->
+<!-- <div style="
+        display:flex;
+        flex-direction:row;
+        "> to create a flex you need two elements just as the one your seeing now the display:flex; snd the flex-direction,:row;-->
+<!-- it means we are going to align it in a horizontal layout-->
+<!-- so this item inside the container are block elements but inside the flex they aren't block elements they behave like inline block elements-->
+<!-- if you make one grid height tall it will be perfectly aligned-->
+<!-- flexbox is another  way of creating horizontal layout and maintaining alignment-->
+<!-- let create another flexbox to practice with-->
+<!-- in grid we use to occupy  the rest of the space 1fr but in flexbox we use flex:1; -->
+<!-- letcopy and paste again to try another thing that's makes flexbox to be related to grid-->
+<!-- change to flex:2; you can see flex:2; is thesmae to 2fr in grid-->
+<!-- so the flex:2; will take twice the remaining space as flex:1; it works thesame as the value in 2fr so you can see the basic thing we do in grid we can also do it in flex box-->
+<!-- now let talk of the differences if you look at the layout for grid the layout is more rigidfor(GRID)-->
+<!-- if you check the 1fr and 2fr in grid you will see we only defined three columns and then the three elements goes inside this columns if you which the element the it will take 100px space and the layout won't change but in flex if you move the first down the layout will change cause it takes itbwidth:100px; with it that makes us to have flexibility layout depending on how many elements we have and what order there in-->
+<!-- so that the big difference between flexbox and grid first GRID=rigid layout while flexbox=flexible layout
+so what the advantages of having a flexible layout like this GRID vs FLEXBOX-->
+<!-- if uou noticed on the top we have a box sign up pic a video symbol and a bell 
+when we are not longed in it will alonly show signup three dot : and box 
+this can be the advantage of using a flexbox than a Grid-->
+<!-- now that the basic of flexbox and the difference from it and Grid
+we are going to our practice project to do some examples that will help us build a header for our final project-->
+<!-- we are going yo do another example so let copy it and go!!-->
+<!-- now for the example we are about to do we are going to use it to create the header in our project-->
+<!-- now let make it have a height and do something that will look like our header-->
+<!-- now let set a border so we will know what we are doing-->
+<!-- now let add a space to the body so that we can scroll down we are going yo use <body style="padding-bottom:1000px;"> for it -->
+    <!-- now we are going yo change each example to 100px-->
+    <!-- we are going to change how dey are align to the left horizontal so we are going to change it using justify-content:start; that the default value this determines how it lead out horizontally. if we put :start; it will be align to the left making it the starting point then when we put :end; it going to be at the right making it the end and we can aldo input :center; it will put all our element to the center and we can also use :space-between; for it gives space between the elements and it make sure that there is equal amount of space between the elements--> <!--  so that's  how we position where elements are going to be horizontally using justify-content:;-->
+    <!-- now we are going to do another example-->
+    <!-- now the last example  we are going yo do is how to align elements vertically--><!-- so let copy it again and create another flexbox wity the example--><!-- we are going to use align-items:; this determines how the elements are aligned vertically the default value is : stretch; as you can see it here the elements are stretching to fill up the vertical space we can put :start; were dey won't take vertical space thry will just take as much ridicsl space they need to --><!-- and dey will be placed at the top or we can apply :end; which will put them in the bottom of the container and we can also put them at the center using align-items:center; making them center align--><!-- now if you look at our project you will see that all of them at the head are perfectly aligned--><!-- now let go to our project   and make the header--><!-- now let create an element at the top to represent our header-->
+<!-- we are going to create a new <div></div> and give it a class of header near the input=""-->
+<!-- so that <div></div> is going yo represent the header in the final project--><!-- put search bar in the new <div></div> header--><!-- now if wr look at it we have 3 difference sections we have the YouTube logo,search bar and some icons at the left--><!-- first we need to create the 3 element aligned them and fill them with the appropriate elements-->
+<!-- we are going to create 3 <div></div> for it for right,left and middle--><!-- let put tge search bar st the middle-section--><!-- now let style the <div></div> to have thesame dimension--><!-- now let move the CSS codes to thier side cuz they are making codes plenty oneCSS file for the video preview then one for the header-->
+<!-- create new folder and name it style-->
+<!-- first one is going to be called video.css and second is header.css--> <!-- now let move it -->
+<!-- so we are grouping styles together to make it easier to read-->
+<!-- now move   p {
+                font-family:roboto, Arial;
+                margin-top:0px;
+                margin-bottom:0px;
+            }
+             to another folder general.css and that is going yo contain all general css code that we target all paragraph on the page-->
+<!-- go into the html file and remove the <style></style>we input>-->
+<!-- now we are going to use a <link rel="stylesheet" href=".css"> element to link our styles -->
+<!-- now we have Linked 3 of our css code to our file      
+ <link rel="stylesheet" href="STYLES /general.css">
+ <link rel="stylesheet" href="STYLES /header.css">
+ <link rel="stylesheet" href="STYLES /video.css">-->
+ <!-- now let focus on our header style 
+ let remove the search block cuz our search is already in a bunch of <div></div> so that will do it for us-->
+ <!-- by default the body has 8px on everyside to get a good design we need to remove it and make it 0 so let go to our paragraph grneral.css-->
+   body {
+                     margin: 0;
+                } this will set all body margin to 0
+                <!-- now let work on hear.css-->
+                <!-- let create a height of 55px for iy to look like out main project-->
+                <!-- now let position the left section, right and middle-->
+                <!-- they are aligned  vertically cuz <div></div> by default display block and we haven't made it a flexbox yet-->
+                <!-- now let turn the header to the flexbox -->
+                <!-- display:flex;
+flex-direction:row;to row to make them horizontally-->
+<!-- and now it only takes as much space as it needs to as in our example-->
+<!-- now we are going yo learn about flexbox-->
+<!-- flexbox is another way to create layout-->
+<!-- flexbox is used to create the header in the page -->
+<!-- flexbox is dimilar to CSS GRID -->
+<!-- it can create the same color layout but it more flexible-->
+<!-- so let go into our code and crrate a new file and practice flexbox-->
+<!-- now we will compare flexbox to grid to see there differences-->
+<!-- now to create a flexbox we now create a <div></div> and inside this <div></div> we create two more <div></div> inside-->
+<!-- so we are going to use inline-block so it will be easy to keep our css and html code together and easy to review in future-->
+<!-- just like grid flexbox also needs a container 
+and the elements inside that container will be our flexbox-->
+<!-- <div style="
+        display:flex;
+        flex-direction:row;
+        "> to create a flex you need two elements just as the one your seeing now the display:flex; snd the flex-direction,:row;-->
+<!-- it means we are going to align it in a horizontal layout-->
+<!-- so this item inside the container are block elements but inside the flex they aren't block elements they behave like inline block elements-->
+<!-- if you make one grid height tall it will be perfectly aligned-->
+<!-- flexbox is another  way of creating horizontal layout and maintaining alignment-->
+<!-- let create another flexbox to practice with-->
+<!-- in grid we use to occupy  the rest of the space 1fr but in flexbox we use flex:1; -->
+<!-- letcopy and paste again to try another thing that's makes flexbox to be related to grid-->
+<!-- change to flex:2; you can see flex:2; is thesmae to 2fr in grid-->
+<!-- so the flex:2; will take twice the remaining space as flex:1; it works thesame as the value in 2fr so you can see the basic thing we do in grid we can also do it in flex box-->
+<!-- now let talk of the differences if you look at the layout for grid the layout is more rigidfor(GRID)-->
+<!-- if you check the 1fr and 2fr in grid you will see we only defined three columns and then the three elements goes inside this columns if you which the element the it will take 100px space and the layout won't change but in flex if you move the first down the layout will change cause it takes itbwidth:100px; with it that makes us to have flexibility layout depending on how many elements we have and what order there in-->
+<!-- so that the big difference between flexbox and grid first GRID=rigid layout while flexbox=flexible layout
+so what the advantages of having a flexible layout like this GRID vs FLEXBOX-->
+<!-- if uou noticed on the top we have a box sign up pic a video symbol and a bell 
+when we are not longed in it will alonly show signup three dot : and box 
+this can be the advantage of using a flexbox than a Grid-->
+<!-- now that the basic of flexbox and the difference from it and Grid
+we are going to our practice project to do some examples that will help us build a header for our final project-->
+<!-- we are going yo do another example so let copy it and go!!-->
+<!-- now for the example we are about to do we are going to use it to create the header in our project-->
+<!-- now let make it have a height and do something that will look like our header-->
+<!-- now let set a border so we will know what we are doing-->
+<!-- now let add a space to the body so that we can scroll down we are going yo use <body style="padding-bottom:1000px;"> for it -->
+    <!-- now we are going yo change each example to 100px-->
+    <!-- we are going to change how dey are align to the left horizontal so we are going to change it using justify-content:start; that the default value this determines how it lead out horizontally. if we put :start; it will be align to the left making it the starting point then when we put :end; it going to be at the right making it the end and we can aldo input :center; it will put all our element to the center and we can also use :space-between; for it gives space between the elements and it make sure that there is equal amount of space between the elements--> <!--  so that's  how we position where elements are going to be horizontally using justify-content:;-->
+    <!-- now we are going to do another example-->
+    <!-- now the last example  we are going yo do is how to align elements vertically--><!-- so let copy it again and create another flexbox wity the example--><!-- we are going to use align-items:; this determines how the elements are aligned vertically the default value is : stretch; as you can see it here the elements are stretching to fill up the vertical space we can put :start; were dey won't take vertical space thry will just take as much ridicsl space they need to --><!-- and dey will be placed at the top or we can apply :end; which will put them in the bottom of the container and we can also put them at the center using align-items:center; making them center align--><!-- now if you look at our project you will see that all of them at the head are perfectly aligned--><!-- now let go to our project   and make the header--><!-- now let create an element at the top to represent our header-->
+<!-- we are going to create a new <div></div> and give it a class of header near the input=""-->
+<!-- so that <div></div> is going yo represent the header in the final project--><!-- put search bar in the new <div></div> header--><!-- now if wr look at it we have 3 difference sections we have the YouTube logo,search bar and some icons at the left--><!-- first we need to create the 3 element aligned them and fill them with the appropriate elements-->
+<!-- we are going to create 3 <div></div> for it for right,left and middle--><!-- let put tge search bar st the middle-section--><!-- now let style the <div></div> to have thesame dimension--><!-- now let move the CSS codes to thier side cuz they are making codes plenty oneCSS file for the video preview then one for the header-->
+<!-- create new folder and name it style-->
+<!-- first one is going to be called video.css and second is header.css--> <!-- now let move it -->
+<!-- so we are grouping styles together to make it easier to read-->
+<!-- now move   p {
+                font-family:roboto, Arial;
+                margin-top:0px;
+                margin-bottom:0px;
+            }
+             to another folder general.css and that is going yo contain all general css code that we target all paragraph on the page-->
+<!-- go into the html file and remove the <style></style>we input>-->
+<!-- now we are going to use a <link rel="stylesheet" href=".css"> element to link our styles -->
+<!-- now we have Linked 3 of our css code to our file      
+ <link rel="stylesheet" href="STYLES /general.css">
+ <link rel="stylesheet" href="STYLES /header.css">
+ <link rel="stylesheet" href="STYLES /video.css">-->
+ <!-- now let focus on our header style 
+ let remove the search block cuz our search is already in a bunch of <div></div> so that will do it for us-->
+ <!-- by default the body has 8px on everyside to get a good design we need to remove it and make it 0 so let go to our paragraph grneral.css-->
+   body {
+                     margin: 0;
+                } this will set all body margin to 0
+                <!-- now let work on hear.css-->
+                <!-- let create a height of 55px for iy to look like out main project-->
+                <!-- now let position the left section, right and middle-->
+                <!-- they are aligned  vertically cuz <div></div> by default display block and we haven't made it a flexbox yet-->
+                <!-- now let turn the header to the flexbox -->
+                <!-- display:flex;
+flex-direction:row;to row to make them horizontally-->
+<!-- and now it only takes as much space as it needs to as in our example-->
+<!-- let give it a background color to see it clearly-->
+<!-- the left and right side have a specific width:; and the middle is flexible--><!-- don't worry you will get better at iy if you practice-->
+<!-- let set a fixed width on the left and the one in the right in the header.css let put a flex:1; in the middle so it will carry the remaining space-->
+<!-- wdith:150; ,flex:1; ,width:200px; -->
+<!-- so we are just simplifying the head to get the bigger picture and then we will go in and add the smaller details -->
+<!-- let set spacing on the left and right of this middle section--><!-- so let set a margin margin-left:70px; now for the right section we are going to add space to margin:35px; add it to the Middle-section-->
+<!-- now we can see the middle expanding and the right and left staying the same way-->
+<!-- theres a part when we are expanding tye page at dome point it stop expanding let learn that and we are going to limit the width for the middle-section--><!-- and thr property to do thst is called max-width:300px;--><!-- so it says immediately it reaches 300px it will stop and stop enlarging-->
+<!-- now let set justify-content:space-between; this to make each section expand to the horizontal space left-right-middle-->
+<!-- so now as you can see it look something like our project--><!-- we learnt about flexbox and we use it to create our layout so in this situation we want to make sure our content size and we wanted to make sure it has a max width:; and some space between that's y we used a flexbox we are forcing on the content size and the layout doesn't matter that much use GRID
+
+and spread our contents evenly-->

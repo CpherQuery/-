@@ -1,0 +1,54 @@
+<!-- we are going to learn CSS GRID it is very useful for use cuz we can use to create a horizontal layout and webpage-->
+<!-- a problem with inline-block is it not perfectly aligned snd not too good fot horizontal layout-->
+<!-- to use the CSS grid we need to create a new file-->
+<!-- except using a proper html structure you can't open it in live sever-->
+<!--  a new way of putting CSS in your work is doing <div style=""></div> -->
+<!-- inline style s helps us write CSS inside HTML-->
+<!-- what a grid -->
+<!-- a grid is a layout that has rows and columns like 3 rows 1 column-->
+<!-- to create a grid we need two steps the first step is to set the display property and we will set it to display:grid;-->
+<!-- now we need to show how many columns our grid will have which is grid-template-Columns:100px 100px;-->
+<!--  now we are going to hive it two values which is the 100px-->
+<!-- the two values determine how wide our grid columns are -->
+<!-- the <div></div> is supposed to take the entire line but when in grid it only takes the entire column-->
+<!-- if you add another element in grind it will align with no space on like inline-block:;-->
+<!-- so we are going to add the another 200px to the value it going to determine how wide our column is
+so the number of value determines the number of columns and the value it self determines the number of width-->
+<!-- so you can see the number 3 column div 200px is bigger than the others-->
+<!-- when you create new grid without creating the columns it raps around it to create another new grid-->
+<!-- we use fr it means free space it tells it to tkse the remaining amount of space in the grid-->
+<!-- this 1fr is what we need in our final design-->
+<!-- grid-template-columns: 100px 1fr 1fr; this now we have two fr this means the first and the last one will occupy the same space making it balanced-->
+<!-- grid-template-columns: 100px 1fr 2fr; if we change to 2fr that means the 2fr will carry twice the space or more of thr space than the 1fr carries-->
+<!-- now that we understand let use grid to create the horizontal layout instead of inline-block-->
+<!-- remember to always put this ss the first step when creating a grid display:grid; cause thats what creates our grid-->
+<!-- now let learn how to create grid 3 sides -->
+<!-- since we are looking for 3 columns we are going to use 1fr for the 3 columns-->
+<!-- and this will create 3 equal columns that will resize with the page-->
+<!-- let also set the height so that it will look like our YouTube channel we are working on-->
+<!-- let add some spacing at the bottom of the grid so that we can scroll the grid up-->
+<!-- if you want to add spacing so that you can scroll up in your website you can add <body style="padding-bottom:1000px;"> at the open tag <body>-->
+<!-- remember if we have more elements than columns it will start rapping down the second row-->
+<!-- now in doing that , that what created the YouTube web that we are seeing-->
+<!-- the space between the columns and rows-->
+<!-- it easy to create the space we just need two CSS properties -->
+<!-- number 1 column-gap:; it very straight forward the way it is we are setting a gap between the columns -->
+<!-- so let set a column-gap of 20px column-gap:20px;-->
+<!-- now let set space between the row we will use the 2nd CSS property called row-gap:;this gives a gap between the rows let set it to 40px row-gap:40px;-->
+<!-- and we have space in the row just like our final design-->
+<!-- so that's how we create a grid like this-->
+<!-- first we define our 3 columns so in this case we want to divede it to three columns that will resize in the page and that's why we use 1fr 1fr 1fr , and then we added space to the column using column-gap:; and then we now add space to the row using row-gap:;-->
+<!-- now let go to our website and apply this skills we just learned-->
+<!-- remember to create a grid we need a container for all the video preview so we will create a div and that will be our containers <div class="video-grid"></div>-->
+<!-- now move all the video preview to the grid-->
+<!-- now to create the grid we have to set styles on the container element which is yhe <div class="video-grid"></div> now go to CSS style and target the .video-grid so that we can style it-->
+<!-- remember the first step is to set display:grid; this creates the gride next is to set grid-template-columns:; this creates the number of columns we want-->
+<!-- do not mix letters or put comer, in between the 1fr  it should be upto 3 in the columns-->
+<!-- now if you check when we try to close and open the browser the images and text still remains dey same that's because we set the width of the video preview and thumbnail at 300px forcing it to remain that way but now we can delete that and make it 100% to maintain the image and the text to fit in the container equally-->
+<!-- it already talking 100% in the container in his on line so display:block; is not necessary so it should be removed-->
+<!-- now we are going to also remove margin-right: 15px; since we are going to create yhe gap using column-gap property we learned earlier -->
+<!-- now the final step is to add a space between the column and row-->
+<!-- we are adding the two main properties 
+which are column-gap:16px; and row-gap:40px;-->
+<!-- the last thing to do is to swap but the thumbnail and image to match our design-->
+<!-- that the end of this lesson  we learnt about CSS grid which is a great way to create horizons layouts that are perfectly aligned and to create the bigger grid in our YouTube project-->

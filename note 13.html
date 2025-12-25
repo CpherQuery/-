@@ -1,0 +1,61 @@
+<!-- now we are going to learn nested flexbox-->
+<!-- go and download all icons and images-->
+<!-- now let create a folder "icons" and put all images inside-->
+<!-- input channel picture to the thumnail folder and put the others in the icons folder-->
+<!-- so in our left-section we are going yo upload of pics and we will do so for others-->
+<!-- the image are loaded but sre too big to be veiwed that why we sre are going to target them using a class=""--><!-- let set the height to 20px-->
+<!-- now we have a problem with the left side header cuz it not a flexbox so we have to make it one because it is sn item inside a fkexbox do align-items doesn't do anything so we have to set a display:flex; to make it a flex box--><!-- so we want to create a space at the left side do we will put margin-left:20px; and margin-right:20px;--><!-- that left picture is by the left it is a little by the right so ley add more spsce and makr it margin-left and right 24px;-->
+<!-- now let remove the background color and the width thst is making our youtube to be force to contain 150px--><!-- netxt we will work on the middle section--><!-- now let go and crrate the search button s and also use flex:1; fot the search to be rizeing with the page--><!-- let go to the middle section where the search is located and create a button we are creating two buttons there the first button will contain the search button that has the icon input an image inside the button 2nd we are going to have our vioce icon as a button input in the 2nd button-->
+<!-- now letmake our buttons bigger and our image smaller to get a better result--><!-- remember to add class to target it will CSS target both-->
+  <button class="search-button">
+            <img src="Icons/search.svg" alt="">
+        </button>
+        <button class="voice-search-button">
+ <img src="Icons/voice-search-icon.svg" alt="">
+        </button>
+            </div> this how it look like
+            
+            
+             height: 40px;
+          width: 60px; so we are going to set a height and width
+          so ve are going to align it verticslly in the center 
+          so the middle section needs to be a flexbox for it to work by setting display:flex;
+          and add align-item:center; to make it canter
+          <!-- we forgot to put flex-direction:row; this tells the flexbox to out our items horizontally and this is actually in default so we don't need it-->
+          <!-- we can just have display flex and align-item:center; and we sre goid to go
+          now that the layout is good we are going to style it one by one--> <!-- we are going to set   flex: 1; to occupier thr remaining space space-bar-->
+<!-- search-bar {
+          flex: 1;
+          height: 34px;
+      } do this  to it to get something vlose to our project-->
+      <!-- using this  .search-bar::placeholder {
+          
+      }
+      you can target placeholder and adjust it or resize it-->
+      <!-- noticed when we stsrt typing the letters sre small so we need to increase the font-size-->
+      <!-- let remove the lightpink background cuz we don't need it anymore-->
+      <!-- the border actually made the height smaller so let increase the height height: 36px; -->
+      <!-- and we are going to do round corners border-raduis: 2px;-->
+      <!-- so now we need to create a Shadow now doing it is box-shadow: inset; inset in the beginning so we have our usual values horizontal position 1px to dey right and 2px to the bottom and a blur of 3px and color rgb(0,0,0.5,);-->
+      <!-- now let style the button-->
+      <!-- we have to -->
+      <!-- in order for us to put the search box and the search button to have just 1 edge we have to use margin-left:-1px; we added negative spacing cuz they substrate space and pulls the element to that side now let us make our button loger by adding the height-->
+      <!-- now let give our button a space before  the button so we use margin-right:10px;-->
+      <!-- so let's make the voice recorder circle by using border-raduis:;-->
+<!-- the thrick to this is if you set it to half the height it will make it round-->
+<!-- to remove border you will have to use border:none;--><!-- margin-top: 4px; to align it with the search -->
+<!-- now we have finished the middle section let go to the right section-->
+<!-- let go and add the images to our html first-->
+<!-- set a class for all the images  and let target the it in our css file style them one by one with height 24 px 32px-->
+<!-- now we want to align them vertically
+we have to turn the container to a flexbox using display:flex; then use align-item:center; to align them vertically find
+right-section in CSS and turn to a flex box-->
+<!-- now we want yo distribute them across in the horizontal space it called justify-content:space-between;-->
+<!-- they are far from each other let decreas it to bring them together--><!-- use border-raduis to make the image channel image circle instead of square-->
+<!--   .current-user-picture {
+          height: 32px;
+          border-radius: 16;
+      } and the trick we learnt is if yiu set half of the height to the border-raduis the image or the object will become circle--><!-- now we have a round photo--><!-- we are pretty much don with that so let get rid of the Blue head backgroud at the right top head--><!-- let give a space as for from the channel picture using margin-right:20px;-->
+      <!-- so our work is shrinking cuz we used flexbox and flexbox is flexible so to stop it let put a property to stop our project from shrinking
+      which is flex-shrink:0; the 0 means don't shrink-->
+      <!-- search bar have a default width thats y it will get to a point where dey won't shrink again so now let put width:0; the 0 represent it tells the search bar to shrink in the search bar this going to reduce it and make it normal-->

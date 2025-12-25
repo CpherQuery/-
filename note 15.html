@@ -1,0 +1,73 @@
+<!-- we are going to talk about position absolute and Relative-->
+
+<!--now we are going to learn another position property we are going to use -->
+<!-- now let go into our position .html file-->
+<!-- so this time we are going to learn position absolute  --><!-- let create a <div></div> below side bar to practice absolute--><!-- now let call it absolute and style it let set a position: absolute;-->
+<!-- let set a background-color:red; so we can ser it clearly--><!-- the position absolute is somehow thesame but they behave diffrently--><!-- if we put absolute to left it will be left in our agr just like position fixed--><!-- if we set top:10px; it will be 10px from the top just like position: fixed;--><!-- they work the same wity position fixed but with 1 key difference--><!-- the position: fixed; the element are placed in the browser window and position: absolute; the element are placed on the page --><!-- position fixed put the element in the browser which doesn't move when we scroll and position absolute position the element on the page which move when we scroll-->
+<!-- right:60px;
+         top:10px;
+         ">. we use this to put our element in a precise location at the top right. because it in our page when we scroll up it will go up
+         one thing that weird is the absolute element is above the header and that Because the absolute element is written below the header element 
+         so normally elements that are written below will appear ontop of elements written above--><!-- but  we can override this by using z-index:; so it determines which element appear in front or in thr back--><!-- so default in index is 0 it asif you don't have it at all--><!-- but elements with higher z-index:; will apper on top of elements with lower z-index so if we put the z-index in the header to 1 it will appear on top of absolute cuz it has a normal z-index of 0--><!-- so if we set absolute z-index:2; it will appear ontop of the header cuz it has a higher z-index of 2 which is higher than 1--><!-- normally we set the z-index to 100 cuz we might have alot of layers and if we don't care about the z-index we should just delete it so it will have a normal default of 0--><!-- now that we have learnt position absolute where do we use it--><!-- it has a key feature  when we place the absolute element in the element it will not be placed in the page anymore but placed relative to the fixed element--><!-- 10px is from the sidebar and top:60; is from the sidebar and not the page --><!-- so whrn the position element is placed in the fixed element it going to be place relative to the fixed element this is the most important feature of absolute--><!-- when we want to put a button in the side bar we can say 0px from the right and left so this will be for only the fixed position not in the page cuz the element is inside the fixed element-->
+         <!-- thats how we attach elements to the side and corners of another element-->
+         <!-- now let look at our final project -->
+         <!-- if we look at our video you can see the time in the video this also done with absolute and we see the notification bell with the numer 1 on it-->
+         <!-- it helps to put elements at the corner s of another element--><!-- normally absolute element syick to the page and can't scroll but we need to use something that cn scroll like in outlr project what we will use to achieve this is to use position:relative; instead--><!-- we are going yo scroll to the bottom of our practice file and set the dive to position relative--><!-- now that we put it in the otger element it means right from the left ,right from the element and not the page--><!-- when absolute element is placed inside another element it will be relative to the element and not the page and position: relative; cuz the element to be normal and that what is used in our main youtube project--><!-- now let put it at the bottom right corner as the time just like our YouTube project--><!-- so let put bottom:10px; snd right:10px; from the relative element--> <!-- and that's how we position the corner to the time to the bottom--><!-- Becease it position: relative; that's y we can scroll the page and it remain normal--><!-- now that we have learnt the technique to put position absolute in position reletive lets apply that to out youtube project--><!-- let add video Time first-->
+<!-- so let go to video.css and put something in inside position absolute in position relative-->
+<!-- let create a <div></div> and give it a class video -time so we can target it in css--> <!-- <!-- and inside we are going to set the time 
+images aren't containers--> --><!-- so now it just a normal <div></div>blet go to our CSS file and style it-->
+<!-- now we are ready to position it we will do poistion absolute to position relative--><!-- remember position relative doesn't do anything it just makes everything normal and that what good with it--><!-- let set the bottom to 8px maybe it will work and right to 5px that's looks okay-->
+<!-- and that's how we put elements inside another element using position absolute inside position relative--><!-- let change the font and style it to match our design--><!-- we need spacing on the inside of the element and that called padding-->
+
+
+ .video-time {
+                   font-family: Roboto, Arial;
+                   font-size: 12px;
+                   font-weight: 500;
+                   padding-left: 4px;
+                   padding-right: 4px;
+                   padding-bottom: 4px;
+                   border-radius: 2px;
+                   padding-top: 4px;
+                   background-color: black;
+                   color: white;
+                   position: absolute;
+                   bottom: 8px;
+                   right: 5px;
+                       
+                }.  and now we created the time at the bottom of the thumbnail video 
+                <!-- now let continue it yourself for the rrst of the video--> <!-- now we are don now the video image is going ontop the header and the text and small pictures goes below it so what happens-->
+                <!-- so we remember when an element is below the header it will show above the header
+                that what happens-->
+                <!-- but i forgot to tell you that this rule doesn't happen in in the position static or this elements with default position--><!-- 
+                position static will always appear in the back--><!-- remember to fix this we are going to use z-index:; to apply in the header.css file-->
+<!-- we have to set it asz-indec to make it apper above all elements--><!-- let set it as z-index:100; so that we will have room if we want to put in between the two--><!-- nkw that it has a z-index:100;  it going to apper above all since there z-index default is 0 and is lesd than 100--><!-- now we fix problem and we are good next is creating the bell notification number (1)--><!-- noe let locate the notification icon--><!-- to put a number remember we need a position absolute in a position relative-->
+<!-- now let create a <div></div> for the image cuz we can't use the image cuz it not a container 
+we will use <div></div> so we can target it in css-->
+<!-- remember the <div></div> does not change anything it just adds a box to what is inside it making us to use it for the position relative-->
+<!-- now let give it a class so we can style it in css--><!-- let create another <div></div> for the notification count and make it 3--><!-- with a class of notifications -count put the <div></div> inside of the image <div></div>--><!-- now we are ready to style  this let go to header.css to style it-->
+<!-- let scroll down to where we have our notifications code and do it under there-->
+<!--     .notification-icon-container {
+          position: relative;
+      }
+      
+      .notifications-count {
+          position: absolute; so this Done now we need to put the number at the top with a circle red background-color-->
+          <!--     .notifications-count {
+          position: absolute;
+          top: -2px;
+          right: -5px;
+          background-color: rgb(200,0,0);
+          color: white;
+          font-family: Roboto, Arial;
+          font-size: 11px;
+          padding-left: 5px;
+          padding-right: 5px;
+          padding-bottom: 2px;
+          padding-top: 2px;
+          border-radius: 10px;
+          
+      } this already the top edge of the notification bell image so now to bypass it and make it even heigher we have to put -2px to achive that put a nagitive - before the number to make it heigher or more--><!-- if we set right  to negative -5px it going to also be -5px above the edge of our relative contsiner-->
+      <!--we learn CSS POSITION so in this lesson we learned how to create elements like the head and sidebar which stick to the page while we scroll and also how to add elements to another element like the time ontop the video thumbnail and the number ontop the notification bell-->
+      
+      so we just learned the major skill in html and CSS

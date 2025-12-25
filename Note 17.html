@@ -1,0 +1,149 @@
+<!-- CSS FEATURES -->
+<!-- in the other lesson we have finished our final project now we will look into more features of css-->
+<!--  useful features of css let start with -->
+<!-- RESPONSIVE DESIGN-->
+<!-- when ee enlarge and make the website small the website will be madevas perfect as possible as it shift that is called responsive design-->
+<!-- if you make our project  small your going to see how squid it is so lets learn how to do this responsive design--><!-- let go to our vode and open video.css -->
+<!-- which controls the video grid styles-->
+<!-- we are going to adjust the sreen grid so that when the screen is small it will be 2 video s per roll and when it big it will be 3 videos per roll-->
+<!-- find video-grid--><!-- we set 3 columns of equal sides--><!-- to make this response we are going to use MEDIA QUERY-->. <!--   @media(max-width:600px){
+                      
+                  }
+                   we have a bunch of css codes there it will respond if it 600px or less--><!-- that what max-width mean -->
+                   
+                   
+                   <!--     @media(max-width:600px){
+                      .video-grid {
+                     grid-template-columns:1fr 1fr ;
+                     
+                     }
+                      
+                 }  
+                  so that means from 0 to 600px we are going to have 2 columns-->
+                  <!-- to know your screen size use your laptop to inspect --><!-- so that the basic of how to create reponsive design using @media Query-->
+                  
+                  <!-- let make if our screen  is very big we will have a 4vidoes in the screen -->
+                  
+                  
+                       @media(min-width:1000px) {
+                       .video-grid {
+              grid-template-columns:1fr 1fr 1fr 1fr ;
+                     
+                     }
+                      
+                  }.  <!-- and when it reaches 1000px it will be four videos per row-->
+                  <!-- what happens is when it hit 1000px the video will be four instead of 3-->
+                  <!-- next let combine them together-->
+                  
+                  
+                  <!--     
+                  @media(max-width:750px){
+                      .video-grid {
+                     grid-template-columns:1fr 1fr ;
+                     
+                     }
+                      
+                 }  
+                 
+                 
+      @media(min-width:751px) and (max-width:999px){
+                       .video-grid {
+              grid-template-columns:1fr 1fr 1fr ;
+                     
+                     }
+                 }
+                  
+                  
+                  @media(min-width:1000px) {
+                       .video-grid {
+              grid-template-columns:1fr 1fr 1fr 1fr ;
+                     
+                     }
+                      
+                  }
+                 
+                 <!-- so from 0 to 750 it will be 2 video and from 751 to 999 it will be 3 videos and from 1000 up it will be 4 videos--> -->
+                 <!-- so this the basic of reponsive design media query's-->
+                 
+                 <!-- lets learn another feature of css called CSS SHORTHAND PROPERTIES
+                 
+                 
+                 instead of setting padding-left-top-bottom-right we can actually use padding which is the shortcut for it
+                 <!-- let set the padding to 4px this the same as setting it in all sides so we don't need that one in the video time anymore-->-->
+                 <!-- it makes our work cleaner and we can also have two values which is padding:10 px 5px--> that will be 10px vertical top and bottom and 5px horizontal left and right 
+                 
+                 we can also have four values
+                 padding:20px 10px 5px 15px;
+                 so 20px is for top 
+                 10px is fot right
+                 5px is for bottom 
+                 15px is for left
+                 
+                 first you start at the top and. work clork wise
+                 we can also use only 
+                 margin:50px;
+                 
+                 it works just like padding instead of putting left, right,left,bottom
+                 
+                 that how we set padding for all four angles using 1 line
+                 now let look at 1 final shoot hand propertie which is the border
+                 let go to header.css file and find search bar
+                 <!-- instead of using barder-width 1px boder-style:solid; border-color:grey;. we can just ut boder and sdd the element like
+                 border:1px solid grey; 
+                 thus going to set everything with just one code of CSS
+                 the border:; property it can set everything for those 3
+                 
+                 <!-- NOW LET LEARN INHERITANCE -->
+                 let go to YouTube.html file Nd go to video-grid
+                 in this any style set to the outer element it will be passed down to the down element 
+                 however not all property are affected by inheritance 
+                 let go to the video.css file
+                 we will add a border:2px solid red;
+                 -->
+<!-- so inheritance work with text text-color and font--><!-- it doesn't aftect things like border margin padding-->
+<!-- text properties will be past down from outer elements to inner elements that what inheritance means-->
+<!-- instead of putting font in video-time we should just put it in our video-grid and it will apply-->
+<!-- so we can set the font and family  up there-->
+<!-- if we want to apply a font to the page we can put it in the body it will apply to all our page it will save us a loot of code-->
+<!-- let go to general.css to apply the font to all-->
+<!-- let get rid of all the font cuz inheritance  is working on the body applying all our font to the body-->
+
+
+<!-- let show one last thing about inheritance 
+let go to general.css file and set color to red-->
+<!-- it will change the color of the entire page to red--><!-- but not all text was turn red so y is that --><!-- well the <body></body> red was applied but the color that didn't change that was because they where targeting small text and they are more specific than the inheritance-->
+<!-- that's called CSS SPECIFICITY>
+the style that has more priority will override the general style 
+<!-- we can dafault style to on outer elements using inheritance and css specificity and we can override it in the inner element-->
+<!-- let go to general.css and get rid of the red-->
+
+<!-- FIND ABOUT HTML AND CSS SPECIFICITY IN THE YOUTUBE CHANNEL-->
+
+<!-- now we are ready to move on -->
+<!-- WE ARE GOING TO LEARN ABOUT SEMANTIC ELEMENTS-->
+<!-- for example <head></head> and <nav></nav> are samentic elements-->
+<!-- it works as a <div></div> except they have a meaning to screen readers search engine and any other robot reading our webpage-->
+<!-- to have the structure of our Webpage recognized correctly we should replace some of the <div></div> witg samantic element-->
+<!-- like we can replace the first <div></div> with the <header></header> it will make it readble by robot but it not different from the <div></div>-->
+<!-- let go and change the sidebar <div></div> to <nav></nav>--><!-- cuz the sidebar on the sidebar on the real YouTube should help us navigate through the website-->
+<!-- another SAMANTIC ELEMENT WE CAN USE IS CALLED
+<main></main>-->
+so this should contain the main contents of your website which should be fir us video thumbnailwe are going yo move everything inside <main></main>
+in the main we have a video grid so some elements are also inside this video-grid so it will be called section of our main webpage 
+<!-- so that how samantic element work they are just like <div></div> but they give our webpage meaning to screen renders and search engines and any kind of robot-->
+
+<!-- THE FINAL THING WE WILL LEARN IS HOW TO WRITE COMMENT -->
+<!-- we can put comment to teach us how we went about our code and not forget cuz it won't show in the webpage cuz the browser ignores it-->
+<!-- we can also write comments in css by writing 
+
+     /* HOW TO WRITE A COMMENT IN  CSS*/
+     /* */
+--> so comment adds information in our code without affecting our webpage 
+<!-- it a really good tool to document your code if you're working with a team-->
+
+
+<!-- REMEMBER ANYTHING IN THIS COURSE IF YOU FORGET IT YOU CAN ALWAYS GOOGLE IT LIKE CSS ROUNDED CORNERS 
+border-radius:2px; AND CSS DON'T WRAP it will give the white-spce:nowrap; property-->
+
+
+this how you continue to learn 

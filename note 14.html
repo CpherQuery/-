@@ -1,0 +1,61 @@
+<!-- now we aee going yo learn the last major skill to finish up our project--><!-- we are going yo learn css position--><!-- it helps us keep the header at the page when we scroll  and also keep the side bar at the top of the page --><!-- and if we see an element untop of another element that using css position--><!-- the video timer is untop of the video the bell icon has a 1untop and when we hover we have a tool tip untop of the page--><!-- so css position adds another position to our page--><!-- so just like the other lessons we are going to create a nee html file to practice position let go css position.html--><!-- go to the <body></body> and create 2 <div></div>--><!-- we are going to use inline style so it will be close to our html file--><!-- set tge height and width to 200px-->
+<!-- we are going to set the other <div></div> as tge first one but with lightpink color--><!-- Css position is the position property><!--  position:static; is the default position it thesame thing as if you don't have anything at all--><!-- now we are going to learn another position element that helps us tick the header ontop while we scroll--><!-- and that element is called position:fixed;--><!-- we are going to create a new <div></div>--><!-- now we are going to learn how to stick it to the top and make it scroll but we don't have much content for that--><!-- so let go to the <body></body> and set a style and height 10000px or bigger to make the page scroll--><!-- now we are going to set the header at fixed so that the header will stick using position:fixed;--><!-- now the header is sticking to the page while we scroll--><!-- now when we added position:fixed; it does'nt take the space anymore cuz it floating above the page'--><!-- so the position:fixed; property has different four different properties we can use to more this elements around the first one is called top:; we can set it to px from the top example top:0px; the header will be at the top top of the page if we set iy to 10px it will 10px down from the window top page--><!-- so top specifes how far the head is frok the top of the window page-->
+<!-- now we can set left:0px; it will be at the left because we set it to 0 if we put it to 10px or 50px it will be 10px or 50px far from the left--><!-- so this works on the four edge of the video we can set top,bottom,left and right it will all determine how far it will be or hoe close it will be to the window page--><!-- and if we set them at opposite direction the element will stretch likr setting right:50px and left:50px; so it is 50px from the left side of the page and 50px from the right of the page so it will stretch to meet the two conditions--><!-- also thesame with top and bottom  if we say top:10px; and bottom:100px it going to meet the condition for 10px from the top and 100px from the down making it to stretch --><!-- so this is how we move this element around using position:fixed;--><!-- so let go to our project and create the header in our project to stick while scrolling--><!-- so if we look at it it is opxfrom the right,left and top but fro the bottom we have to calculate it to get what we are looking for-->
+<!-- so in this situation we are going to use height and width depending on the type of position you are in--><!-- if you want it to resize with the page you will use this   top:0px;
+        left:0px;
+        right:0px;
+        bottom:100px; but if you don't it to you will use height and width--> <!-- we are setting the height to 50px so it won't resize with the page height:50px;--><!-- so that how we create something like the YouTube header in our project--><!-- but now if we see the header is covering the first div 1 so we need a property to push our content below the header --><!-- so let add a margin-top:60px; to it to create the space between the content and header-->
+<!-- we have 60px from the head and the header and we can now see the space adding a margin is not the proper way to do this cuz if we move thr<div></div> to the down it won't take effect again so we need something that will remain constant-->
+<!-- so we are going to apply this to the body applying margin or padding cuz this bare the two ways we can add it but it best to use padding cus it going to create space inside of our webpage at the top padding-top:60px; so thst we will have lots of space st the top inside and now the header is not covering the content we have inside--><!-- so now that we have learnt position:fixed and how to move and resize our elements so let go into our project-->
+<!-- so let add to our YouTube body <body style="
+    height:10000px;
+    "> and make let work on it-->
+    <!-- so we going to go to our header.css file and add position:fixed;--><!-- so we want it to be 0px fron the left,right and top --><!-- so now we loose our background color tge reason is that when we did I set a position:fixed; the header takes space on the page  and the page happens to be white which now made the header white but now that it is flosting ontop of the page we can now see it is transparent--><!-- so to add our background color we just need to set tge background-color property to white now save it--><!-- and now we are back to where we where now if you noticed when we start scrolling you will notice our header sticks to the top while we scroll--><!-- and that exactly what we want now we have the problem where the header is covering our content--><!-- so remember the way to fix this is to add padding-top:80px; to our header so we are going to go to our general.css to do that so the only thing we are missing is the border at the bottom let go to our header.css and add that--><!--    background-color: white;
+      border-bottom-width: 1px;
+      border-bottom-style: solid;
+      border-bottom-color: rgb(228,228,228);
+      so if we add this  we will get what we want to the bottom for our header-->
+      <!-- next we are going to learn how to create the side bar it just like the header it ticks to the page while we scroll--><!-- this another example of position:fixed; we are going to go to our practice file-->
+<!-- this Time below the header we are going yo create our side bar so we will create another <div></div>--><!-- thr <div></div> is going to be our side bar so we are going to set the style and a background-color of green and a color of white-->
+<!-- now we are going to stick the sidebar to our browser or page using position:fixed; --><!-- now it sticking to our brower while we scroll now we are going to put the side bar to the correct place using right,top,bottom and left 
+let look at our project--><!-- so we want the left bar to stick to the left of the page so it will be left:0px;--><!-- now we want it to be at the bottom of the page so it will be bottom:0px;--><!-- and top :50px; so it will meet it -->
+<!-- so now we don't want the bar to resize with the page so we will now use width:; instead of right:;-->
+<!-- now the fixed element is covering our body so now we have to add a padding to the body cuz we want extra space at the left.  padding-left:80px;-->
+<!-- which is more than the sidebar 72px 
+we have a personal problem I don't know why when we add width:; the green searchbar was gone I don't know if Maybe a result of us using phone--><!-- so that how we create a side-bar-->
+
+
+
+  <div style="
+        background-color:green;
+        color:white;
+        position:fixed;
+        left:0px;
+        bottom:0px;
+        top:50px
+        width:72px;
+        ">
+           sidebar 
+            </div>
+        
+        that how it surposed to be not 
+        
+          <div style="
+        background-color:green;
+        color:white;
+        position:fixed;
+        left:0px;
+        bottom:0px;
+        top:50px
+            
+        ">
+           sidebar 
+            </div>
+        in the practice css position file
+        <!-- let go yo YouTube .html-->
+        <!-- let create it under our heardet let create a <div></div>-->
+<!-- after my channel png we create a <div></div> under it so we are going to call it sidebar and give it a class of sidebar so we can Target it in our CSS we are going to create a file in the style folder called sidebar.css-->
+<!-- let link it like this  <link rel="stylesheet" href="STYLES /sidebar.css"> so we will be able to style it-->
+<!-- so we are going to target the side bar and set position to fixed so that it will stick to the page--><!-- we want it to be 0px to the left and bottom and now and let set the top to the header of the :55px;--><!-- so with position fixed it is floating and doesn't have a background and now we have to give it now. background-color: white;-->
+<!-- so now we have the sidebar now let set width of 72px--><!-- so now the side bar is covering of contents so we are going to add padding to it let go to the general.css and style the body with padding-left:80px;-->
+<!-- so that how to use position:fixed; to make elements stick to our page while we scroll like our header and sidebar-->

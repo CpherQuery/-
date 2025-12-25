@@ -1,0 +1,134 @@
+<!-- now we are going yo finish our project-->
+<!-- we are going to finish the search bar -->
+<!-- we are going to resize our video so it will look like our design-->
+<!--  and lastly we are going to create the tool tips when we hover over the icons-->
+<!-- so we will first finish creating the search bar--><!-- let scroll down in our YouTube.html file and find the sidebar a reference design now in it we have a box image and text first let create the box-->
+<!-- we are to create 6 boxes we are going to use 6 <div></div> with it--><!-- now let style it so it will have the same size as each boxes--><!-- let go to our css let go to sidebar .css and style it let target side bar -link let give it a backgroud-color so that we can see them-->
+<!-- let set a height cuz without setting height the <div></div> has a height of 0--><!-- let add a space in each box using magin-bottom:1px;--><!-- now we can remove thr margin and increase the height--><!-- let create a hover to show grey instead of setting the     background-color: rgb(235,235,235);
+            }--><!-- now let add the content in each of the boxes--><!-- we need to download the icons so right click inspect den download your image-->
+            <!-- now let go to each <div></div> element and load our icon--><!-- let reduce the image size using a new css technique-->
+            
+            
+     <!-- GO AND LEARN ALL TYPES OF CSS SELECTOR-->
+     
+     
+     <!-- if we use sidebar-link,
+                    height 
+       we can target two class in our html file-->
+       <!-- or we can use .sidebar-link img
+       the between the link and img signifies to target all images in the .sidebar so that what we are going to use
+       so let style the images and make them smaller 
+       next let center it vertically and horizontally-->
+       <!-- this can be done using a flexbox-->
+       <!-- let make each of the sidebar-link a flex box --><!--  display: flex;
+              justify-content: center; this  will open the flexbox and center the image/contents--<!--   align-items: center; this going to align and center them vertically--><!-- next we are going to add the text--><!-- let add a <div></div> to each of the 6<div></div> this what we will use for the text-->
+              <!-- now let style the text we are going to us this again   .sidebar-link div {
+                
+            } this going yo target all div in sidebar-link and not on the hole cod or page--><!-- let us first change the font -->
+            <!-- now the problem is the element is appearing beside each other not aside so let fix that--><!-- remember we can set flex-direction:row; it displays the horizontally and flex-direction:column; displays them vertically which is what we want-->
+            <!-- great now by default  flex is displayed horizontally but if we want to change this to flex-direction: column; it will be displayed vertically-->
+            <!-- the flex-direction: column; reverse the  justify-content: center; now affects the vertical direction instead of the horizontal 
+              align-items: center; it now affects the horizontal direction instead of the vertical direction-->
+              <!-- let add space between it let add margin-bottom--><!-- so let make the sidebar to cover the header let use z-index to do this-->
+              <!-- since our header is 100 let make our sidebar 200 so it will cover it-->
+              <!-- now let make the icon in the sidebar come down so we will make use of padding-top:;--><!-- let make the cursor a pointer when we hover over it so let use cursor:pointer; -->
+<!-- so let continue na ✓--><!-- now let resize the video page to match our design--><!-- let increease space on the left side of the page using padding we will find it in general.css let make the left padding 96px so now let also add a space to the right of the page using padding-right also padding-right: 24px; so now if we compare it our video is now in a the right size--><!-- let change our background-color cuz our final project color is light-grey and ours is white so let change it to light-grey now let go to our CSS general.css body and set the page background-color-->
+<!-- or this background-color: rgb(248,248,248); -->
+<!-- let go to video.csd and make our channel picture smaller let make the width: 36px;--><!-- now let reduce the space from the channel picture and thumbnail video let make the margin:8px;--><!-- let adjeust the space between the two text under the thumbnail video let locate in vide.css video-title-->
+<!-- let make the       margin-bottom: 10px; -->
+<!-- now let create the tool tip when we hover the icon now let add some tooltip under the icon first-->
+<!-- let go to our html and scroll up to our header --><!-- now let use a tooltip to position the element--><!-- now let create a <div></div> inside a button--><!-- now we need to position relative to the button so we are using position absolute inside position relative--><!-- now let add the properties  we are going to go to the header.css file because the search bar and icons are in the header--><!-- now let scroll down till we find our search-button let put position:relative; since it our container --><!-- nothing happened because that how position:relative; work now the magic comes when we set it to position: absolute; now let target it and set the class to tooltip--><!--  .search-button .tooltip {
+          
+      }
+      now we are using advanced css selector we are targeting tooltip inside search-button and not in all the age--><!-- now let set it to position : absolute;--><!-- now we can start positioning the it the text--><!-- let set background-color to grey so we can see it better--><!-- and color: white; -->
+      
+      <!--   .search-button .tooltip {
+          position: absolute;
+          background-color: grey;
+          color: white;
+          padding-top: 4px;
+          padding-left: 8px;
+          padding-right: 8px;
+          padding-bottom: 4px;
+          border-radius: 2px;
+          font-size: 12px;
+          
+      }let use bottom:0; to put it at the bottom of the button or this bottom: -30px;--><!-- we are going to use sudo classes to make it hover--><!--  .search-button:hover .tooltip {
+          
+      } now we can start we are going yo target the tooltip when we hover--><!-- we are going yo set search-button .tooltip { opacity to 0-->
+      <!-- and set search-button:hover .tooltip { opacity to 1 so when we hover it will show only when we hover--><!-- because we set a opacity we aee going to set this transition: opacity 0.15s; it will determine how long the transition will stand-->
+      <!-- let disable property on the tooltip and set it to the button so it will only hover there-->
+      <!-- we are using this pointer-events: none; this means if it hovers on the tooltip it will do nothing--><!-- and that's how we create a tooltip in out webpage--><!-- and let do it for every icon-->
+      <!-- let copy the first <div></div> we used for the seaech button and copy it to the microphone icon--><!-- remember we are going to use again position absolute inside position relative--<!-- 
+      .search-button,
+       .voice-search-button {
+         position: relative;  -->
+         
+         
+         <!--  .search-button .tooltip,
+       .voice-search-button .tooltip{ 
+       
+       <!--    .search-button:hover .tooltip,
+        .voice-search-button .tooltip{
+      opacity: 1; -->
+      
+      this helps  and saves time to code by Just using comer, to target more that one html element-->
+      
+      <!-- 
+      
+      .search-button:hover .tooltip,
+      .voice-search-button:hover .tooltip { so now the text is ontop the voice search let fix this by using this white-space: nowrap; that will prevent the text from wrapping around let canter the tooltip wity the voice search using flexbox Because witg it you can center vertical and horizontal-->
+      
+      <!--  .search-button,
+       .voice-search-button {
+         display: flex;
+         justify-content: center; this will center it --><!-- let remove  the search-icon and the vioce search-icon margin-top: 4px; let allow flexbox to handle vertical centering better--><!-- in the right section let create a <div></div> as a container for the other icon tooltip-->
+         
+         <!--    <div class="unpload-icon-container">
+   <img class="upload-icon"src="Icons/upload.svg" alt="">
+                </div>
+ like this -->
+ 
+ <!--  <div class="unpload-icon-container">
+   <img class="upload-icon"src="Icons/upload.svg" alt="">
+  <div class="tooltip">create</div>
+                </div> now let change toposition relative and position absolute inside let add to  .search-button,
+       .voice-search-button,
+       .upload-icon-continer {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         position: relative;
+           cuz it has already center everything-->
+           
+           <!-- let add here in there in absolute    .search-button .tooltip,
+         .voice-search-button .tooltip,
+         .upload-icon-continer .tooltip{
+          position: absolute;
+          background-color: grey;
+          color: white;
+          padding-top: 4px;
+          padding-left: 8px;
+          padding-right: 8px;
+          padding-bottom: 4px;
+          border-radius: 2px;
+          font-size: 12px;
+          bottom: -30px;
+          opacity: 0;
+          transition: opacity 0.15s;
+          pointer-events: none;
+          white-space: nowrap;
+      }
+        -->
+        let add it here so it will hover <!-- 
+        
+         -->   .search-button:hover .tooltip,
+      .voice-search-button:hover .tooltip
+      .upload-icon-continer:hover .tooltip {
+       opacity: 1;
+          
+      } <!-- and it will have an opacity of 1-->
+      
+      
+      now let do the rest our self
+<!-- now we are nearly done with our project-->
